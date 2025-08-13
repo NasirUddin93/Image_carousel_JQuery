@@ -1,0 +1,44 @@
+/* Slider container */
+.slider-container {
+    position: relative;
+    width: 600px;
+    margin: 50px auto;
+    overflow: hidden;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+}
+
+/* Wrapper for all slides */
+.slider-wrapper {
+    display: flex;
+    width: 100%;
+    position: relative;
+    left: 0;
+}
+
+/* Each slide */
+.slide {
+    width: 600px;
+    flex-shrink: 0;
+}
+
+/* Buttons */
+button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+button:hover {
+    background-color: rgba(0,0,0,0.8);
+}
